@@ -23,7 +23,7 @@ Comment utiliser
 - Ouvrez les notebooks dans `projects/<project>/notebooks/analysis.ipynb`
   (ex : `jupyter notebook` ou `jupyter lab`).
 - Les données brutes vont dans `projects/<project>/data/raw/`.
-- Les données nettoyées vont dans `projects/<project>/data/cleaned/`.
+- Les données nettoyées vont dans `projects/<project>/data/cleaned/`. (Il est possible qu'aucun fichier ne soit présent si une méthode de flags a été utilisée dans le projet pour conserver les données brutes)
 - Les rapports PDF se trouvent dans `projects/<project>/reports/`.
 
 Contribuer
